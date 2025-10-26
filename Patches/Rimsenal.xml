@@ -21,7 +21,7 @@
 				</li>
 
 				<li Class="SafePatcher.PatchOperationSetModExtension">
-					<xpath>Defs/ThingDef[defName="GD_MSSS"]</xpath>
+					<xpath>Defs/thingDef[defName="GD_MSSS"]</xpath>
 					<value>
 						<li Class="MuzzleFlash.MuzzleFlashProps">
 							<def>MF_StandardMuzzleFalshTwo</def>
@@ -54,19 +54,6 @@
 							<drawSize>(1,1)</drawSize>
 							<offsets>
 								<li>(0.25,0.11)</li>
-							</offsets>
-						</li>
-					</value>
-				</li>
-				
-				<li Class="SafePatcher.PatchOperationSetModExtension">
-					<xpath>Defs/ThingDef[defName="GD_TacticalPistol"]</xpath>
-					<value>
-						<li Class="MuzzleFlash.MuzzleFlashProps">
-							<def>MF_StandardMuzzleFalshTwo</def>
-							<drawSize>(0.72,0.6)</drawSize>
-							<offsets>
-								<li>(0.27,0.11)</li>
 							</offsets>
 						</li>
 					</value>
@@ -137,8 +124,8 @@
 					</value>
 				</li>
 				
-				<li Class="SafePatcher.PatchOperationSetModExtension">
-					<xpath>Defs/ThingDef[defName="GD_MSSS"]</xpath>
+				<!-- <li Class="SafePatcher.PatchOperationSetModExtension">
+					<xpath>Defs/thingDef[defName="GD_MSSS"]</xpath>
 					<value>
 						<li Class="MuzzleFlash.MuzzleFlashProps">
 							<def>MF_StandardMuzzleFalshThree</def>
@@ -148,7 +135,7 @@
 							</offsets>
 						</li>
 					</value>
-				</li>
+				</li> -->
 				
 				<li Class="SafePatcher.PatchOperationSetModExtension">
 					<xpath>Defs/ThingDef[defName="GD_GrenadeLauncher"]</xpath>
@@ -164,7 +151,7 @@
 				</li>
 
 				<li Class="SafePatcher.PatchOperationSetModExtension">
-					<xpath>Defs/ThingDef[defName="GD_INGrenadeLauncher"]</xpath>
+					<xpath>Defs/thingDef[defName="GD_INGrenadeLauncher"]</xpath>
 					<value>
 						<li Class="MuzzleFlash.MuzzleFlashProps">
 							<def>MF_StandardMuzzleFalsh</def>
@@ -177,7 +164,7 @@
 				</li>
 				
 				<li Class="SafePatcher.PatchOperationSetModExtension">
-					<xpath>Defs/ThingDef[defName="GD_SKGrenadeLauncher"]</xpath>
+					<xpath>Defs/thingDef[defName="GD_SKGrenadeLauncher"]</xpath>
 					<value>
 						<li Class="MuzzleFlash.MuzzleFlashProps">
 							<def>MF_StandardMuzzleFalsh</def>
@@ -190,7 +177,7 @@
 				</li>
 				
 				<li Class="SafePatcher.PatchOperationSetModExtension">
-					<xpath>Defs/ThingDef[defName="GD_BSLauncher"]</xpath>
+					<xpath>Defs/thingDef[defName="GD_BSLauncher"]</xpath>
 					<value>
 						<li Class="MuzzleFlash.MuzzleFlashProps">
 							<def>MF_StandardMuzzleFalsh</def>
