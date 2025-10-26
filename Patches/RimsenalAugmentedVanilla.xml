@@ -217,9 +217,9 @@
 					</value>
 				</li>
 
-				<!--Smart brains-->
+				<!--Smart brains / Smart weapons have been moved to RimsenalSpacer as of 2025 and no longer referenced in augmentedVanilla-->
 
-				<li Class="SafePatcher.PatchOperationSetModExtension">
+				<!-- <li Class="SafePatcher.PatchOperationSetModExtension">
 					<xpath>Defs/ThingDef[defName="Gun_SmartRifle"]</xpath>
 					<value>
 						<li Class="MuzzleFlash.MuzzleFlashProps">
@@ -282,7 +282,7 @@
 							</offsets>
 						</li>
 					</value>
-				</li>
+				</li> -->
 			</operations>
 		</match>
 	</Operation>
